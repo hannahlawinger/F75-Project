@@ -65,17 +65,21 @@ To reproduce the analysis and generate the report:
 
 2.  Open the project in RStudio.
 
-3.  Restore the required R packages using `renv::restore()`.
+3.  Open a terminal in the project’s root directory.
 
-4.  Open a terminal in the project’s root directory.
+4.  Run the following command to install the required R packages:
 
-5.  Run:
+```         
+make install
+```
+
+5.  Once the packages have been installed, run:
 
 ```         
 make
 ```
 
-The Makefile runs the necessary analysis scripts and renders the final report.
+The Makefile executes the necessary analysis scripts and renders the final project report.
 
 ## Outputs
 
