@@ -4,8 +4,6 @@ data <- read.csv(
   file = here::here("data/raw/f75_interim.csv")
 )
 
-install.packages("gtsummary")
-install.packages("dplyr")
 library(dplyr)
 library(gtsummary)
 

@@ -4,7 +4,7 @@ data <- read.csv(
   file = here::here("data/raw/f75_interim.csv")
 )
 
-install.packages("ggplot2")
+
 library(ggplot2)
 
 data$days_stable <- as.numeric(data$days_stable)
